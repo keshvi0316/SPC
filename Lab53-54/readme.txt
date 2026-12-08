@@ -1,0 +1,1 @@
+This program demonstrates the use of structures in C to add two distances measured in feet and inches. It stores the feet and inches of both distances using structure variables, adds them separately, and converts every 12 inches into 1 foot. Finally, it displays the total distance in feet and inches.
