@@ -1,43 +1,38 @@
-// Program to add two distances in feet and inches using structures
+// Program to add two complex numbers using structures in C
 #include <stdio.h>
 
-struct distance
+struct complex
 {
-    int feet;
-    int inch;
+    int real;
+    int imag;
 };
 
 int main()
 {
-    struct distance d1, d2, sum;
+    struct complex c1, c2, sum;
 
-    printf("Enter first distance:\n");
-    printf("Enter feet: ");
-    scanf("%d", &d1.feet);
+    printf("Enter first complex number:\n");
 
-    printf("Enter inches: ");
-    scanf("%d", &d1.inch);
+    printf("Enter real part: ");
+    scanf("%d", &c1.real);
 
-    printf("\nEnter second distance:\n");
-    printf("Enter feet: ");
-    scanf("%d", &d2.feet);
+    printf("Enter imaginary part: ");
+    scanf("%d", &c1.imag);
 
-    printf("Enter inches: ");
-    scanf("%d", &d2.inch);
+    printf("\nEnter second complex number:\n");
 
-    // Adding distances
-    sum.feet = d1.feet + d2.feet;
-    sum.inch = d1.inch + d2.inch;
+    printf("Enter real part: ");
+    scanf("%d", &c2.real);
 
-    // Converting inches into feet
-    if(sum.inch >= 12)
-    {
-        sum.feet = sum.feet + sum.inch / 12;
-        sum.inch = sum.inch % 12;
-    }
+    printf("Enter imaginary part: ");
+    scanf("%d", &c2.imag);
 
-    printf("\nTotal Distance = %d feet %d inches",
-           sum.feet, sum.inch);
+    // Adding two complex numbers
+    sum.real = c1.real + c2.real;
+    sum.imag = c1.imag + c2.imag;
+
+    printf("\nSum of complex numbers = %d + %di",
+           sum.real, sum.imag);
 
     return 0;
 }
