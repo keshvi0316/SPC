@@ -1,0 +1,1 @@
+This program demonstrates the use of two-dimensional arrays in C to find the transpose of a matrix. It accepts the number of rows, columns, and matrix elements from the user. The program interchanges the rows and columns by storing each element at its reversed position and displays both the original and transposed matrices.
