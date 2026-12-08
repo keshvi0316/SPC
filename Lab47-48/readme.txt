@@ -1,0 +1,1 @@
+ This program demonstrates the use of two-dimensional arrays in C to perform multiplication of two matrices. It accepts the dimensions and elements of both matrices from the user and checks whether multiplication is possible. Using three nested loops, it multiplies the corresponding row and column elements, stores the result in a third matrix, and displays the resultant matrix.
