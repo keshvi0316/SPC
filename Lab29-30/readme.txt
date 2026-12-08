@@ -1,0 +1,1 @@
+This program demonstrates the use of nested `switch` statements and conditional logic in C to perform two operations through a menu-driven system. The first option checks whether an entered alphabet is a vowel or consonant, while the second option determines whether a given number is positive, negative, or zero. It also uses a `default` case to handle invalid inputs and choices.
