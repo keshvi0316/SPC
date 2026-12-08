@@ -1,0 +1,1 @@
+ This program demonstrates the use of a user-defined function to identify prime numbers within a given interval. It accepts the starting and ending values from the user and uses the `isPrime()` function to check each number in the range. If a number is prime, it is displayed. This program helps understand function calling, conditional statements, and loops in C.
