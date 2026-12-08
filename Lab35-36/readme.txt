@@ -1,0 +1,1 @@
+This set of programs demonstrates the use of loops and jump statements in C. The first program prints the first 10 Fibonacci numbers using a `for` loop. The second program calculates the sum of all even numbers up to a user-entered value of N. The third program demonstrates the working of `break`, `continue`, and `goto` statements to control the flow of execution in a loop.
