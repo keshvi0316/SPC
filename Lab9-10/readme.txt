@@ -1,0 +1,1 @@
+This program demonstrates the use of variables and constants in C. It declares variables of different data types, including int, float, and char, and defines constants using the const keyword and #define preprocessor directive. The program displays all the stored values using the printf() function.
