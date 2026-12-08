@@ -1,0 +1,1 @@
+This program demonstrates the use of structures and arrays in C to store and display the details of multiple students. It uses a structure to store each student's roll number, name, and marks. An array of structures is used to maintain multiple student records, while loops are used to accept and display the information of each student.
