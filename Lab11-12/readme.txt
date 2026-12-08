@@ -1,0 +1,1 @@
+This program demonstrates different fundamental data types in C, including `int`, `float`, `double`, and `char`, along with type modifiers such as `short`, `long`, and `unsigned`. It uses the `sizeof()` operator to display the memory size of different data types and performs basic arithmetic operations to demonstrate their usage in C programming.
