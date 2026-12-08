@@ -1,0 +1,1 @@
+This program demonstrates the use of `while` loops and arithmetic operators in C to count the total number of digits and reverse a given number. It accepts an integer from the user, extracts individual digits using the modulus operator (`%`), and processes them using division. Finally, it displays the total digit count and the reversed number.
