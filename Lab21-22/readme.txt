@@ -1,0 +1,1 @@
+This program demonstrates the use of a `while` loop in C to calculate the sum of the first N natural numbers. It accepts a positive integer from the user, adds all numbers from 1 to N using a loop, and displays the final sum. It also checks for invalid input to ensure that the entered number is positive.
