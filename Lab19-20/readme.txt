@@ -1,0 +1,1 @@
+This program demonstrates the use of an `if-else-if` ladder and `switch-case` statements in C to calculate a student's grade based on their marks. It accepts marks from the user, assigns a grade according to predefined ranges, and uses a `switch-case` statement to display the corresponding remarks. It also checks for invalid marks outside the range of 0 to 100.
