@@ -1,0 +1,1 @@
+This program demonstrates the use of structures in C to store and display information of five employees. It uses an array of structures to maintain multiple employee records and an array within the structure to store each employee's monthly salaries. The program uses loops to accept and display employee details, including ID, name, designation, and salary.
