@@ -1,0 +1,1 @@
+This program demonstrates the use of nested `for` loops in C to print two star patterns. Both patterns display a right-angled triangle consisting of stars, with the number of stars increasing in each row from 1 to 6. It helps understand the use of nested loops and pattern printing in C.
