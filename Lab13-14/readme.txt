@@ -1,0 +1,1 @@
+This program demonstrates various types of operators available in C, including arithmetic, relational, logical, assignment, increment/decrement, and bitwise operators. It performs different operations on predefined integer variables and displays the results using `printf()`. The program helps understand how different operators work and how they are used in C programming.
