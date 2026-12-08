@@ -1,3 +1,4 @@
+//Program to print the number pattern
 #include <stdio.h>
 
 int main()
