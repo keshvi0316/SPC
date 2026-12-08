@@ -1,0 +1,1 @@
+This program demonstrates the use of header files, preprocessor directives, symbolic constants, and comments in C. It defines the value of PI and the radius using `#define`, calculates the area of a circle, and displays the result using `printf()`. It also illustrates the use of single-line and multi-line comments to explain the code.
