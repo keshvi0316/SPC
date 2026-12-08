@@ -1,0 +1,1 @@
+his program demonstrates the use of structures in C to add two complex numbers. It uses a structure to store the real and imaginary parts of each complex number. The program accepts two complex numbers from the user, adds their real and imaginary parts separately, and displays the resulting complex number.
