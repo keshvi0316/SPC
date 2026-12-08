@@ -1,0 +1,1 @@
+This program demonstrates a basic C program that displays the message "Hello, C!" on the screen using the `printf()` function. It introduces the basic structure of a C program, including the header file, `main()` function, and return statement.
