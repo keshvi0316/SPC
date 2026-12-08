@@ -1,0 +1,1 @@
+This program demonstrates the use of basic data types and input/output functions in C to store and display student details. It accepts the student's name, age, and marks in three subjects using scanf() and displays the entered information using printf() with appropriate formatting.
