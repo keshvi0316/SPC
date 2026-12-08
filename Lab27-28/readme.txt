@@ -1,0 +1,1 @@
+This program demonstrates the use of a `for` loop in C to generate the Fibonacci series up to a user-specified number of terms. It initializes the first two terms as 0 and 1, then calculates each subsequent term by adding the previous two terms. The generated Fibonacci series is displayed on the screen.
