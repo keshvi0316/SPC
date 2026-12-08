@@ -1,0 +1,1 @@
+This program demonstrates the use of built-in string functions in C through a menu-driven approach. It allows users to find the length, concatenate, copy, compare, and reverse strings using functions like strlen(), strcat(), strcpy(), and strcmp(). The program uses a switch statement and a do-while loop to perform operations until the user chooses to exit.
