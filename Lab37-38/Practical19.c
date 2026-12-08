@@ -1,6 +1,5 @@
-#include <stdio.h>
-
 // Function to check whether a number is prime
+#include <stdio.h>
 int isPrime(int n)
 {
     int i;
