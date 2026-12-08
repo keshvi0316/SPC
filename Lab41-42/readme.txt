@@ -1,0 +1,1 @@
+ This program demonstrates the four storage classes in C: `auto`, `static`, `register`, and `extern`. It declares and displays an automatic variable, a register variable, and an external global variable. It also uses a static variable inside a function to show how its value is retained between multiple function calls.
