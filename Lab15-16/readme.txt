@@ -1,0 +1,1 @@
+This program demonstrates the use of the ternary operator and type casting in C. It uses a nested ternary operator to find the maximum among three numbers. It also performs type conversions between integer, float, and character data types using explicit type casting. Finally, it displays the maximum number and the results of different type conversions.
