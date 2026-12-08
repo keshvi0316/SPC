@@ -1,0 +1,1 @@
+This program demonstrates the use of nested `for` loops in C to print a multiplication number pattern. It uses two loops to generate and display the products of row and column numbers in a tabular format, forming a 6 × 6 multiplication table.
